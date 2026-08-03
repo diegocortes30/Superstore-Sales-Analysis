@@ -31,31 +31,31 @@ Incluye información de pedidos, productos, clientes, ventas, ganancias, descuen
 - Existen productos específicos con pérdidas consistentes, identificados en el Top 5 de productos menos rentables, que deberían revisarse en cuanto a su política de descuento o precio.
 
 ## Vista del Dashboard
-Se encuentran en la carpeta Images adjunta en este archivo
-
+![Home](Images/Home.png)
+![General Dashboard](Images/General_Dashboard.png)
+![Profitability Dashboard](Images/Profitability_Dashboard.png)
+![Details](Images/Details.png)
 
 ## Estructura del repositorio
 
 ```
-superstore-sales-analysis/
+Superstore-Sales-Analysis/
 ├── README.md
-├── data/
-│   └── Sample_Superstore.xlsx
-├── notebooks/
-│   └── Proyecto_Superstore.ipynb
-├── powerbi/
-│   └── Dashboard_Superstore.pbix
-└── images/
+├── Dashboard Superstore.pbix
+├── Proyecto_Superstore.ipynb
+├── Sample_ Superstore.xlsx
+└── Images/
     └── (capturas del dashboard)
 ```
 
 ## Cómo reproducirlo
 
 1. Clona este repositorio
-2. Abre `notebooks/Proyecto_Superstore.ipynb` en Google Colab
-3. Sube el archivo de datos (`data/Sample_Superstore.xlsx`) cuando el notebook lo solicite
+2. Abre `Proyecto_Superstore.ipynb` en Google Colab
+3. Sube el archivo de datos (`Sample_ Superstore.xlsx`) cuando el notebook lo solicite
 4. Corre todas las celdas en orden (Runtime → Run All)
-5. Abre `powerbi/Superstore_Dashboard.pbix` en Power BI Desktop para explorar el dashboard interactivo
+5. Abre `Dashboard Superstore.pbix` en Power BI Desktop para explorar el dashboard interactivo
+
 
 ## Autor
 
