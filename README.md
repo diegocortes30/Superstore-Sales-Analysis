@@ -31,12 +31,7 @@ Incluye información de pedidos, productos, clientes, ventas, ganancias, descuen
 - Existen productos específicos con pérdidas consistentes, identificados en el Top 5 de productos menos rentables, que deberían revisarse en cuanto a su política de descuento o precio.
 
 ## Vista del Dashboard
-
-
-![Home](images/home.png)
-![General Dashboard](images/general_dashboard.png)
-![Profitability Dashboard](images/profitability_dashboard.png)
-![General Dashboard](images/details.png)
+Se encuentran en la carpeta Images adjunta en este archivo
 
 
 ## Estructura del repositorio
